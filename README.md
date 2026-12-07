@@ -1,4 +1,4 @@
-# Hi, I'm Pablo 👋
+# Hi, I'm Pable 👋
 
 Software engineer from Argentina. Videogames got me into computers, and I never
 really left: most of what's here is a side project built for fun, usually in Go.
