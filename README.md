@@ -14,9 +14,9 @@ really left: most of what's here is a side project built for fun, usually in Go.
   demo into a single HTML file with a 2D round-by-round replay.
 - **[cobra-shell](https://github.com/pableeee/cobra-shell)**: an interactive
   shell with tab completion for any Cobra CLI, without touching the target binary.
-- **[implgen](https://github.com/pableeee/implgen)**: a fork of uber-go/mock
-  whose `mockgen` also generates tracing, metrics and logging decorators for Go
-  interfaces.
+- **[binoracle](https://github.com/pableeee/binoracle)**: differential testing
+  for binaries you have no source for. It runs the original machine code in an
+  emulator and turns it into test fixtures for your port.
 
 ## Also tinkering with
 
